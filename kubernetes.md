@@ -1,5 +1,5 @@
 Sprint 1 
-![](https://ibb.co/Nj2gDSX)
+
 Metricas iniciales:	
 a)	20
 b)	18
