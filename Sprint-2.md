@@ -29,12 +29,12 @@
 * >    Hs estimadas:	1
 * >    Hs reales: 0,5	
 * >    completado? :no
-* Metricas iniciales:
+### Metricas iniciales:
 > * a)	18
 > * b)	6
 > * c)	5
 > * d)b/c	1.2
-* Metricas finales:	
+### Metricas finales:	
 > * e)	17
 > * f)	5
 > * g)	17
